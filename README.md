@@ -1,79 +1,75 @@
-👋 Hi, I’m Vishnu Gupta
+# 👋 Hi, I’m Vishnu Gupta
 
-🎓 Engineering Student | Aspiring Data Analyst | Data Science Learner
+🎓 **Engineering Student | Aspiring Data Analyst | Data Science Learner**
 
-I am a Bachelor of Engineering student currently learning Data Science and Data Analytics, with a strong interest in understanding data, extracting insights, and solving real-world problems using a data-driven approach.
+I am a Bachelor of Engineering student currently learning **Data Science and Data Analytics**, with a strong interest in understanding data, extracting insights, and solving real-world problems using a data-driven approach.
 
-💡 About Me
+---
 
-🎓 Bachelor of Engineering student under the University of Mumbai
+## 💡 About Me
 
-📊 Learning Data Analysis & Data Science fundamentals
+- 🎓 Bachelor of Engineering student under the **University of Mumbai**
+- 📊 Learning **Data Analysis & Data Science fundamentals**
+- 🧠 Interested in data interpretation, insights, and decision-making
+- 📚 Building a strong foundation in analytics and programming
+- 🎯 Career goal: To grow into a **professional Data Analyst / Data Scientist**
 
-🧠 Interested in data interpretation, insights, and decision-making
+---
 
-📚 Building a strong foundation in analytics and programming
+## 🛠️ Skills & Tools
 
-🎯 Career goal: To grow into a professional Data Analyst / Data Scientist
+### 📊 Data & Analytics (Learning)
+- Data Analysis fundamentals
+- Data interpretation & reporting
+- Statistics basics (learning phase)
 
-🛠️ Skills & Tools
+### 💻 Programming & Web Basics
+- HTML (basic)
+- CSS (basic)
 
-Data & Analytics (Learning)
+### 🧰 Tools
+- Git & GitHub
+- VS Code
 
-Data Analysis fundamentals
+---
 
-Data interpretation & reporting
+## 📚 Education
 
-Statistics basics (learning phase)
+- **Bachelor of Engineering**
+- **New Horizon Institute of Technology and Management**
+- **University of Mumbai**
 
-Programming & Web Basics
+---
 
-HTML (basic)
+## 🌱 Currently Learning
 
-CSS (basic)
+- Data Science concepts
+- Data Analytics workflow
+- Python for data analysis *(learning)*
+- Statistics for data-driven decision making
 
-Tools
+---
 
-Git & GitHub
+## 🚀 Projects
 
-VS Code
+- Academic and practice-based projects related to **data analysis and learning exercises**
+- Repository-based learning projects to strengthen analytics fundamentals
 
-📚 Education
+---
 
-Bachelor of Engineering
+## 🤝 Interests & Collaboration
 
-New Horizon Institute of Technology and Management
+- Beginner-friendly **data analysis projects**
+- Learning-focused collaborations
+- Improving analytical thinking and problem-solving skills
 
-University of Mumbai
+---
 
-🌱 Currently Learning
+## 📫 Connect With Me
 
-Data Science concepts
+- 📧 Email: *vishnu.gupta.st@gmail.com*
+- 💼 LinkedIn: *www.linkedin.com/in/vishnu-gupta-754b472a2*
 
-Data Analytics workflow
+---
 
-Python for data analysis (learning)
-
-Statistics for data-driven decision making
-
-🚀 Projects
-
-Academic and practice-based projects related to data analysis and learning exercises
-
-Repository-based learning projects to strengthen analytics fundamentals
-
-🤝 Interests & Collaboration
-
-Interested in beginner-friendly data analysis projects
-
-Open to collaboration on learning-focused repositories
-
-Actively improving analytical thinking and problem-solving skills
-
-📫 Connect With Me
-
-📧 Email: vishnu.gupta.st@gmail.com
-
-💼 LinkedIn: www.linkedin.com/in/vishnu-gupta-754b472a2
-
-⭐ Thanks for visiting my GitHub profile. I’m continuously learning and building my skills in data analytics.
+⭐ *Thanks for visiting my GitHub profile. I’m continuously learning and building my skills in data analytics.*
